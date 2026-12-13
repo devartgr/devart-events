@@ -4,6 +4,26 @@
     <changelog>
         <element>pkg_devartevents</element>
         <type>package</type>
+        <version>1.2.3</version>
+        <addition>
+            <item>Thin content plugin plg_content_devarteventsrating hosts DevArt Rating on event detail pages (context com_devartevents.item)</item>
+        </addition>
+        <change>
+            <item>Soft dependency on com_devartrating 1.1.1+; Events remains safe when Rating is missing</item>
+            <item>Rating host: enable on install only; on update move default ordering 0 before Comments-like content plugins</item>
+            <item>Permanent event delete notifies Rating/Comments hosts after commit with canonical context com_devartevents.item (soft-fail)</item>
+            <item>Stars render only when Rating Settings enable_events is On</item>
+        </change>
+        <note>
+            <item>Requires Joomla 6.0+ and PHP 8.3.0+</item>
+            <item>Requires com_devartrating 1.1.1+ with enable_events On for stars; Comments soft host requires com_devartcomments 1.0.83+</item>
+            <item>Recommended update when using DevArt Rating on event pages</item>
+        </note>
+    </changelog>
+
+    <changelog>
+        <element>pkg_devartevents</element>
+        <type>package</type>
         <version>1.2.2</version>
         <change>
             <item>SEF slug policy: correct event/category id with wrong or missing alias accepts the item and marks the route tainted so the Joomla SEF system plugin issues a single 301 to the canonical id-alias URL</item>

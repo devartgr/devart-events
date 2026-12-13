@@ -6,12 +6,12 @@
         <element>pkg_devartevents</element>
         <type>package</type>
         <client>site</client>
-        <version>1.2.2</version>
+        <version>1.2.3</version>
         <infourl title="DevArt Events">https://github.com/devartgr/joomla-devart-events</infourl>
         <downloads>
-            <downloadurl type="full" format="zip">https://github.com/devartgr/joomla-devart-events/releases/download/v1.2.2/pkg_devartevents_v1.2.2.zip</downloadurl>
+            <downloadurl type="full" format="zip">https://github.com/devartgr/joomla-devart-events/releases/download/v1.2.3/pkg_devartevents_v1.2.3.zip</downloadurl>
         </downloads>
-        <sha256>e7224b610916bc91ce36269bd10b649f2b64e7c3313f14357f51cdd8053b8e95</sha256>
+        <sha256>235b0b0f7994c25698343e52eb2511c1e5316cd0dd820e615b1d0635c3c81cd6</sha256>
         <tags>
             <tag>stable</tag>
         </tags>

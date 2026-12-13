@@ -4,7 +4,7 @@ Professional event management for Joomla 6, designed for municipalities, cultura
 
 ![Joomla](https://img.shields.io/badge/Joomla-6.x-blue)
 ![PHP](https://img.shields.io/badge/PHP-8.3%2B-green)
-![Release](https://img.shields.io/badge/Version-1.2.2-orange)
+![Release](https://img.shields.io/badge/Version-1.2.3-orange)
 ![License](https://img.shields.io/badge/License-GPL--2.0--or--later-red)
 
 ## Overview
@@ -22,9 +22,13 @@ The package installs:
 - `com_devartevents` — administrator and frontend event component
 - `mod_devartevents` — configurable frontend event module
 - `plg_content_devarteventscomments` — thin Comments host for event detail pages
+- `plg_content_devarteventsrating` — thin Rating host for event detail pages
 
-`com_devartcomments` 1.0.83+ is a soft dependency (not bundled). The panel
-appears only when Comments is enabled and Comments Settings `enable_events` is On.
+Soft dependencies (not bundled):
+
+- `com_devartcomments` 1.0.83+ — Comments panel when Comments Settings
+  `enable_events` is On
+- `com_devartrating` 1.1.1+ — stars when Rating Settings `enable_events` is On
 
 ## Requirements
 
@@ -291,7 +295,7 @@ Security features include:
 
 1. Download the latest package ZIP.
 2. Open **System → Install → Extensions** in Joomla.
-3. Upload `pkg_devartevents_v1.2.2.zip`.
+3. Upload `pkg_devartevents_v1.2.3.zip`.
 4. Confirm that both the component and module were installed.
 5. Open **Components → DevArt Events** and review the configuration.
 6. Create or import events and configure the required Joomla menu items or modules.
@@ -312,23 +316,23 @@ Updates are applied to the complete `pkg_devartevents` package so the component 
 
 ## Current Release
 
-Version: `1.2.2`
+Version: `1.2.3`
 
 Download:
 
 ```text
-https://github.com/devartgr/joomla-devart-events/releases/download/v1.2.2/pkg_devartevents_v1.2.2.zip
+https://github.com/devartgr/joomla-devart-events/releases/download/v1.2.3/pkg_devartevents_v1.2.3.zip
 ```
 
 SHA-256:
 
 ```text
-e7224b610916bc91ce36269bd10b649f2b64e7c3313f14357f51cdd8053b8e95
+235b0b0f7994c25698343e52eb2511c1e5316cd0dd820e615b1d0635c3c81cd6
 ```
 
 ## Verification
 
-Version 1.2.2 validation targets:
+Version 1.2.3 validation targets:
 
 - PHP syntax validation
 - XML validation
