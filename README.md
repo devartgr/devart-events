@@ -1,11 +1,11 @@
-# DevArt Events for Joomla
+# DevArt Events
 
 Professional event management for Joomla 6, designed for municipalities, cultural organizations, associations, conferences, educational institutions, publishers, businesses, and high-traffic event portals.
 
 ![Joomla](https://img.shields.io/badge/Joomla-6.x-blue)
 ![PHP](https://img.shields.io/badge/PHP-8.3%2B-green)
-![Release](https://img.shields.io/badge/Version-1.2.3-orange)
-![License](https://img.shields.io/badge/License-GPL--2.0--or--later-red)
+![Release](https://img.shields.io/badge/Version-1.2.4-orange)
+![License](https://img.shields.io/badge/License-GPL--3.0--or--later-red)
 
 ## Overview
 
@@ -295,7 +295,7 @@ Security features include:
 
 1. Download the latest package ZIP.
 2. Open **System → Install → Extensions** in Joomla.
-3. Upload `pkg_devartevents_v1.2.3.zip`.
+3. Upload `pkg_devartevents_v1.2.4.zip`.
 4. Confirm that both the component and module were installed.
 5. Open **Components → DevArt Events** and review the configuration.
 6. Create or import events and configure the required Joomla menu items or modules.
@@ -309,30 +309,24 @@ Always test updates on a staging website before production deployment.
 The package supports Joomla native updates through:
 
 ```text
-https://raw.githubusercontent.com/devartgr/joomla-devart-events/main/update.xml
+https://raw.githubusercontent.com/devartgr/devart-events/main/update.xml
 ```
 
 Updates are applied to the complete `pkg_devartevents` package so the component and module remain on the same version.
 
 ## Current Release
 
-Version: `1.2.3`
+Version: `1.2.4`
 
 Download:
 
 ```text
-https://github.com/devartgr/joomla-devart-events/releases/download/v1.2.3/pkg_devartevents_v1.2.3.zip
-```
-
-SHA-256:
-
-```text
-235b0b0f7994c25698343e52eb2511c1e5316cd0dd820e615b1d0635c3c81cd6
+https://github.com/devartgr/devart-events/releases/download/v1.2.4/pkg_devartevents_v1.2.4.zip
 ```
 
 ## Verification
 
-Version 1.2.3 validation targets:
+Version 1.2.4 validation targets:
 
 - PHP syntax validation
 - XML validation
@@ -367,7 +361,7 @@ php scripts/build.php
 
 ## License
 
-DevArt Events is distributed under the GNU General Public License version 2 or later.
+DevArt Events is distributed under the GNU General Public License version 3 or later.
 
 See `LICENSE.txt` for the complete license text.
 
@@ -377,4 +371,7 @@ Kostas Stathopoulos — DevArt
 
 Website: [https://devart.gr](https://devart.gr)
 
-GitHub: [https://github.com/devartgr/joomla-devart-events](https://github.com/devartgr/joomla-devart-events)
+GitHub: [https://github.com/devartgr/devart-events](https://github.com/devartgr/devart-events)
+
+> DevArt is not affiliated with or endorsed by the Joomla! Project or Open Source Matters, Inc.
+> Joomla! is a registered trademark of Open Source Matters, Inc.

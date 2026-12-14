@@ -1,5 +1,24 @@
 <?xml version="1.0" encoding="utf-8"?>
 <changelogs>
+    <changelog>
+        <element>pkg_devartevents</element>
+        <type>package</type>
+        <version>1.2.4</version>
+        <change>
+            <item>First-party code licensed under GNU GPL version 3 or later (GPL-3.0-or-later)</item>
+            <item>Full GPL-3.0 license text shipped in the package ZIP and every inner extension ZIP</item>
+            <item>GitHub repository and Joomla update server URLs use devart-events (formerly joomla-devart-events)</item>
+            <item>Administrator dashboard external hub cards for GitHub, Joomla Extension Directory, and live demo, plus support note</item>
+            <item>Shipped package README documents the public 1.2.4 download URL and GPL-3.0-or-later badge</item>
+        </change>
+        <note>
+            <item>Requires Joomla 6.0+ and PHP 8.3.0+</item>
+            <item>Install or update using the full pkg_devartevents package only</item>
+            <item>For DevArt Rating on event pages (since 1.2.3): com_devartrating 1.1.1+ with enable_events On</item>
+            <item>Recommended update for licensing, update feeds, and administrator dashboard quick links</item>
+        </note>
+    </changelog>
+
 
     <changelog>
         <element>pkg_devartevents</element>
