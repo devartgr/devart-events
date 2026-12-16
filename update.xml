@@ -6,12 +6,12 @@
         <element>pkg_devartevents</element>
         <type>package</type>
         <client>site</client>
-        <version>1.2.4</version>
+        <version>1.2.5</version>
         <infourl title="DevArt Events">https://github.com/devartgr/devart-events</infourl>
         <downloads>
-            <downloadurl type="full" format="zip">https://github.com/devartgr/devart-events/releases/download/v1.2.4/pkg_devartevents_v1.2.4.zip</downloadurl>
+            <downloadurl type="full" format="zip">https://github.com/devartgr/devart-events/releases/download/v1.2.5/pkg_devartevents_v1.2.5.zip</downloadurl>
         </downloads>
-        <sha256>d2ef90b660759fbbba3add37d8960faaaaaded1ff4ea7c5edfad1f31b285eff8</sha256>
+        <sha256>cbab2c51f346b9c49169cfe88e1e81ed308fcee3ae73f87baef41b0ceb38f8fb</sha256>
         <tags>
             <tag>stable</tag>
         </tags>

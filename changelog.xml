@@ -3,6 +3,28 @@
     <changelog>
         <element>pkg_devartevents</element>
         <type>package</type>
+        <version>1.2.5</version>
+        <change>
+            <item>Reject non-scalar frontend query parameters (arrays) so crafted URLs no longer cause HTTP 500</item>
+            <item>Sanitize list pagination and ordering request keys before Joomla ListModel::populateState</item>
+            <item>Invalid or array event id returns HTTP 404 instead of a server error</item>
+            <item>Historic non-SEF id:alias and id-alias request forms still resolve to the numeric id</item>
+            <item>Frontend filter state is re-applied after ListModel::populateState so session filter bags cannot override menu/request rules</item>
+            <item>Safer pagination integer math and stricter Y-m-d date parsing for request filters</item>
+            <item>Category and Tag models use the same scalar id helpers; TagModel accepts tag_id fallback like the Tag view</item>
+            <item>Root README documents the thin Rating host plugin</item>
+        </change>
+        <note>
+            <item>Requires Joomla 6.0+ and PHP 8.3.0+</item>
+            <item>Install or update using the full pkg_devartevents package only</item>
+            <item>No database schema changes</item>
+            <item>Recommended update for public listing and event detail stability</item>
+        </note>
+    </changelog>
+
+    <changelog>
+        <element>pkg_devartevents</element>
+        <type>package</type>
         <version>1.2.4</version>
         <change>
             <item>First-party code licensed under GNU GPL version 3 or later (GPL-3.0-or-later)</item>
